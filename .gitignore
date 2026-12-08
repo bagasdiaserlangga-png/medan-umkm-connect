@@ -1,0 +1,22 @@
+# Local database credentials/config
+/config/database.php
+.env
+.env.*
+
+# Local database dumps/backups (current SQL contains DROP TABLE and plaintext demo passwords)
+/database.sql
+*.sql
+*.sql.gz
+*.dump
+
+# Uploaded files and runtime data
+/uploads/
+/storage/
+/logs/
+*.log
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
